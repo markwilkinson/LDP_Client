@@ -1,5 +1,5 @@
 require "bundler/setup"
-require "ldp"
+require "ldp_simple"
 
 RSpec.configure do |config|
   # Enable flags like --only-failures and --next-failure

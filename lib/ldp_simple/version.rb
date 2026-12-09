@@ -1,5 +1,3 @@
 module LDP
-      module VERSION
-            VERSION = "0.0.2"
-      end
+  VERSION = "0.0.8"
 end
